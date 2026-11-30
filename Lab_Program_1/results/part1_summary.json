@@ -1,0 +1,42 @@
+{
+  "optimum": {
+    "w": 2.936746324859502,
+    "b": 1.9206091387737492,
+    "mse": 1.0421418614052422
+  },
+  "rows": [
+    {
+      "Variant": "Batch GD (B=N)",
+      "Updates/epoch": 1,
+      "Total updates": 30,
+      "Final w": "2.792",
+      "Final b": "2.283",
+      "Final MSE": "1.1878",
+      "Epochs to <=1.05*opt": "not reached",
+      "Loss std (last epoch)": "0.0000",
+      "Time (ms)": "0.4"
+    },
+    {
+      "Variant": "Stochastic GD (B=1)",
+      "Updates/epoch": 200,
+      "Total updates": 6000,
+      "Final w": "2.680",
+      "Final b": "1.822",
+      "Final MSE": "1.1569",
+      "Epochs to <=1.05*opt": 1,
+      "Loss std (last epoch)": "0.1621",
+      "Time (ms)": "40.2"
+    },
+    {
+      "Variant": "Mini-batch GD (B=16)",
+      "Updates/epoch": 13,
+      "Total updates": 390,
+      "Final w": "2.925",
+      "Final b": "1.922",
+      "Final MSE": "1.0423",
+      "Epochs to <=1.05*opt": 3,
+      "Loss std (last epoch)": "0.0047",
+      "Time (ms)": "2.9"
+    }
+  ]
+}
