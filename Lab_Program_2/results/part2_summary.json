@@ -1,0 +1,129 @@
+{
+  "correctness": [
+    {
+      "Op": "conv2d",
+      "k": 1,
+      "stride": 1,
+      "padding": 0,
+      "Output shape": "(4, 8, 32, 32)",
+      "max |im2col - torch|": "1.8e-15",
+      "max |naive - torch|": "1.3e-15"
+    },
+    {
+      "Op": "conv2d",
+      "k": 3,
+      "stride": 1,
+      "padding": 0,
+      "Output shape": "(4, 8, 30, 30)",
+      "max |im2col - torch|": "8.9e-15",
+      "max |naive - torch|": "1.1e-14"
+    },
+    {
+      "Op": "conv2d",
+      "k": 3,
+      "stride": 1,
+      "padding": 1,
+      "Output shape": "(4, 8, 32, 32)",
+      "max |im2col - torch|": "7.1e-15",
+      "max |naive - torch|": "1.1e-14"
+    },
+    {
+      "Op": "conv2d",
+      "k": 3,
+      "stride": 2,
+      "padding": 1,
+      "Output shape": "(4, 8, 16, 16)",
+      "max |im2col - torch|": "7.1e-15",
+      "max |naive - torch|": "7.1e-15"
+    },
+    {
+      "Op": "conv2d",
+      "k": 5,
+      "stride": 1,
+      "padding": 2,
+      "Output shape": "(4, 8, 32, 32)",
+      "max |im2col - torch|": "1.6e-14",
+      "max |naive - torch|": "2.1e-14"
+    },
+    {
+      "Op": "conv2d",
+      "k": 5,
+      "stride": 2,
+      "padding": 0,
+      "Output shape": "(4, 8, 14, 14)",
+      "max |im2col - torch|": "1.4e-14",
+      "max |naive - torch|": "1.4e-14"
+    },
+    {
+      "Op": "conv2d",
+      "k": 7,
+      "stride": 3,
+      "padding": 3,
+      "Output shape": "(4, 8, 11, 11)",
+      "max |im2col - torch|": "1.8e-14",
+      "max |naive - torch|": "3.6e-14"
+    },
+    {
+      "Op": "maxpool2d",
+      "k": 2,
+      "stride": 2,
+      "padding": 0,
+      "Output shape": "(4, 3, 16, 16)",
+      "max |im2col - torch|": "0.0e+00",
+      "max |naive - torch|": "0.0e+00"
+    },
+    {
+      "Op": "maxpool2d",
+      "k": 3,
+      "stride": 2,
+      "padding": 0,
+      "Output shape": "(4, 3, 15, 15)",
+      "max |im2col - torch|": "0.0e+00",
+      "max |naive - torch|": "0.0e+00"
+    },
+    {
+      "Op": "maxpool2d",
+      "k": 3,
+      "stride": 1,
+      "padding": 1,
+      "Output shape": "(4, 3, 32, 32)",
+      "max |im2col - torch|": "0.0e+00",
+      "max |naive - torch|": "0.0e+00"
+    },
+    {
+      "Op": "maxpool2d",
+      "k": 3,
+      "stride": 2,
+      "padding": 1,
+      "Output shape": "(4, 3, 16, 16)",
+      "max |im2col - torch|": "0.0e+00",
+      "max |naive - torch|": "0.0e+00"
+    },
+    {
+      "Op": "maxpool2d",
+      "k": 4,
+      "stride": 4,
+      "padding": 0,
+      "Output shape": "(4, 3, 8, 8)",
+      "max |im2col - torch|": "0.0e+00",
+      "max |naive - torch|": "0.0e+00"
+    }
+  ],
+  "timing": [
+    {
+      "Implementation": "NumPy naive loops",
+      "Time (ms)": "207.42",
+      "Speed-up vs naive": "1x"
+    },
+    {
+      "Implementation": "NumPy im2col + GEMM",
+      "Time (ms)": "0.32",
+      "Speed-up vs naive": "643x"
+    },
+    {
+      "Implementation": "PyTorch F.conv2d",
+      "Time (ms)": "0.04",
+      "Speed-up vs naive": "4906x"
+    }
+  ]
+}

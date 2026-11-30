@@ -11,8 +11,9 @@ Repository for the **Deep Learning Lab continuous-evaluation (CE) programs**.
 | # | Program | Folder |
 |---|---|---|
 | 1 | Gradient-descent variants, optimisers & LR schedules, overfitting & regularisation (dropout / L2 / augmentation / early stopping), plain vs residual MLPs on Fashion-MNIST | [Lab_Program_1](Lab_Program_1/) |
+| 2 | Hugging Face Hub, `datasets` & model cards, NumPy convolution & max-pooling (`im2col`), kernel/stride/padding ablation, and BasicCNN for CIFAR-10 | [Lab_Program_2](Lab_Program_2/) |
 
-More CE programs will be added as `Lab_Program_2/`, `Lab_Program_3/`, … in this repository.
+More CE programs will be added as `Lab_Program_3/`, … in this repository.
 
 ## Setup
 
