@@ -1,0 +1,10 @@
+{
+  "grad_flow_ratio_t1_over_tT": {
+    "RNN": 3.795772851404343e-12,
+    "LSTM": 9.44306272805313e-11,
+    "GRU": 1.5575583456086493e-10
+  },
+  "unclipped_max_grad": 4.429671764373779,
+  "unclipped_final_loss": 0.16691550612449646,
+  "clipped_final_loss": 0.16837060451507568
+}
